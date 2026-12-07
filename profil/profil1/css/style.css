@@ -1,0 +1,6 @@
+a { text-decoration: none; color: black; }
+body { margin: 0; }
+.section { background-size: cover; background-position: center; padding: 20px 10px 60px; min-height: 100vh; }
+.light, .light a { color: white; }
+.light h1, .light h2, .light h3, .light p { text-shadow: 2px 2px 5px black; }
+.footer { text-align: center; padding: 10px; font-size: 14px; }
