@@ -1,0 +1,17 @@
+WEBSITE ISMI - VERSI TAMPILAN BARU
+
+Cara menjalankan:
+1. Ekstrak folder ZIP.
+2. Pindahkan folder 16325009_Angellica Br Pinem_Hyperlink ke htdocs (jika menggunakan XAMPP).
+3. Jalankan Apache dari XAMPP.
+4. Buka browser: http://localhost/16325009_Angellica%20Br%20Pinem_Hyperlink/
+
+Perubahan:
+- Tampilan CSS diperbarui dengan gaya soft, bersih, dan estetik.
+- Halaman Galeri memakai foto-foto yang dikirimkan dan disusun dalam format potret.
+- Klik foto untuk memperbesar; tutup dengan tombol X, klik area gelap, atau tekan Escape.
+- Halaman Berita memuat lima ringkasan berita, kategori, tanggal, sumber media, dan tautan sumber.
+- Gambar pada kartu berita adalah ilustrasi pendukung dari Unsplash, bukan foto dokumentasi langsung. Tautan sumber media disediakan untuk membaca berita.
+
+Catatan:
+File PHP dan konten halaman lain tetap dipertahankan sebisa mungkin. Foto tambahan tersimpan di folder galeri/.

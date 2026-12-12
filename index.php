@@ -82,6 +82,7 @@
       <input type="password" class="form-control mb-3" placeholder="Password" required>
       <button type="submit" class="btn btn-gold">MASUK</button>
     </form>
+    <p class="mt-3 mb-0"><a href="landing.php" style="color: #2b2b2b;">Kembali ke halaman utama</a></p>
   </div>
 
   <body class="ghibli-bg"></body>
