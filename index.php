@@ -1,3 +1,9 @@
+<?php
+if (!isset($_GET['login'])) {
+    header('Location: landing.php');
+    exit;
+}
+?>
 <!DOCTYPE html>
 <html lang="id">
 <head>

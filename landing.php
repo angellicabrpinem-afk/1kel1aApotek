@@ -52,11 +52,11 @@
         <p>Selamat datang. Silakan pilih anggota untuk membuka halaman beranda.</p>
 
         <p>
-            <a class="pilihan" href="alisa/beranda.php">Alisa</a>
-            <a class="pilihan" href="ismi/beranda.php">Ismi</a>
+            <a class="pilihan" href="alisa/index.php">Alisa</a>
+            <a class="pilihan" href="ismi/index.php">Ismi</a>
         </p>
 
-        <p><a class="login" href="index.php">Masuk ke halaman login</a></p>
+        <p><a class="login" href="index.php?login=1">Masuk ke halaman login</a></p>
     </div>
 </body>
 </html>

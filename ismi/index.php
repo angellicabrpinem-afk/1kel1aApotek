@@ -1,3 +1,3 @@
 <?php
-header('Location: landing.php');
+header('Location: beranda.php');
 exit;
